@@ -1,19 +1,19 @@
 # Bring Ubuntu up to date
 `$ sudo apt update && sudo apt upgrade && sudo apt dist-upgrade`
 
-
-`$ cd /usr/bin`
-
+## Remove any previous rclone installs (config files are preserved)
 `$ sudo rm /usr/bin/rclone`
 
-`$ cd ~/`
-
+## Install curl
 `$ sudo apt install curl -y`
 
+Download latest rclone version
 `$ curl -O https://downloads.rclone.org/rclone-current-linux-amd64.zip`
 
+## Extract it
 `$ unzip rclone-current-linux-amd64.zip`
 
+## Copy rclone to /usr/bin and adjust permissions
 `$ cd rclone-*-linux-amd64`
 
 `$ sudo cp rclone /usr/bin/`
@@ -22,17 +22,20 @@
 
 `$ sudo chmod 755 /usr/bin/rclone`
 
+## Update mandb
 `$ sudo mkdir -p /usr/local/share/man/man1`
 
 `$ sudo cp rclone.1 /usr/local/share/man/man1/`
 
 `$ sudo mandb`
 
+## Clean leftover files
 `$ cd ~`
 
 `$ rm -Rf rclone-v*`
 
 `$ rm rclone-current-linux-amd64.zip`
+
 
 ## Run rclone config to setup. See rclone config docs for more details.
 
