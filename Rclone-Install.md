@@ -1,41 +1,42 @@
-{{{$ sudo apt update && sudo apt upgrade && sudo apt dist-upgrade}}}
+# Bring Ubuntu up to date
+`$ sudo apt update && sudo apt upgrade && sudo apt dist-upgrade`
 
 
-{{{$ cd /usr/bin}}}
+`$ cd /usr/bin`
 
-{{{$ sudo rm /usr/bin/rclone}}}
+`$ sudo rm /usr/bin/rclone`
 
-{{{$ cd ~/}}}
+`$ cd ~/`
 
-{{{$ sudo apt install curl -y}}}
+`$ sudo apt install curl -y`
 
-{{{$ curl -O https://downloads.rclone.org/rclone-current-linux-amd64.zip}}}
+`$ curl -O https://downloads.rclone.org/rclone-current-linux-amd64.zip`
 
-{{{$ unzip rclone-current-linux-amd64.zip}}}
+`$ unzip rclone-current-linux-amd64.zip`
 
-{{{$ cd rclone-*-linux-amd64}}}
+`$ cd rclone-*-linux-amd64`
 
-{{{$ sudo cp rclone /usr/bin/}}}
+`$ sudo cp rclone /usr/bin/`
 
-{{{$ sudo chown root:root /usr/bin/rclone}}}
+`$ sudo chown root:root /usr/bin/rclone`
 
-{{{$ sudo chmod 755 /usr/bin/rclone}}}
+`$ sudo chmod 755 /usr/bin/rclone`
 
-{{{$ sudo mkdir -p /usr/local/share/man/man1}}}
+`$ sudo mkdir -p /usr/local/share/man/man1`
 
-{{{$ sudo cp rclone.1 /usr/local/share/man/man1/}}}
+`$ sudo cp rclone.1 /usr/local/share/man/man1/`
 
-{{{$ sudo mandb}}}
+`$ sudo mandb`
 
-{{{$ cd ~}}}
+`$ cd ~`
 
-{{{$ rm -Rf rclone-v*}}}
+`$ rm -Rf rclone-v*`
 
-{{{$ rm rclone-current-linux-amd64.zip}}}
+`$ rm rclone-current-linux-amd64.zip`
 
-Run rclone config to setup. See rclone config docs for more details.
+## Run rclone config to setup. See rclone config docs for more details.
 
-rclone config
+### rclone config
 
 Add a "remote" (n)
 No remotes found - make a new one
