@@ -7,7 +7,7 @@
 ## Install curl
 `$ sudo apt install curl -y`
 
-Download latest rclone version
+## Download latest rclone version
 `$ curl -O https://downloads.rclone.org/rclone-current-linux-amd64.zip`
 
 ## Extract it
@@ -39,7 +39,7 @@ Download latest rclone version
 
 ## Run rclone config to setup. See rclone config docs for more details.
 
-### rclone config
+rclone config
 
 Add a "remote" (n)
 No remotes found - make a new one
