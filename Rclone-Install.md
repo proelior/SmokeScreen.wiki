@@ -58,8 +58,8 @@ Choose a number from below, or type in your own value
 Storage> 11
 Paste id and secret from  https://console.developers.google.com/
 Google Application Client Id - leave blank normally. 
-client_id> 45363736110-lltdfcmtqsa18hjesuqce1ts1rbs73h9.apps.googleusercontent.com
-client_secret> TlyN8a3-gGka1PXUJPx3zUdJ
+client_id> xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx.apps.googleusercontent.com
+client_secret> xxxxxxxxxxxxxxxxxxxxxxxx
 Scope that rclone should use when requesting access from drive.
 Choose a number from below, or type in your own value
 1 / Full access all files, excluding Application Data Folder.
